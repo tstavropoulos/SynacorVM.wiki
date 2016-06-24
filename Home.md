@@ -13,4 +13,4 @@ _Challenge created by Eric Wastl [@ericwastl](https://twitter.com/ericwastl)_
 
 ### Navigation:  
 [Introduction](Introduction)  
-[Table of Contents](Table_of_Contents)
+[Table of Contents](Table of Contents)
