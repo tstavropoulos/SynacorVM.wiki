@@ -6,4 +6,6 @@ During one of our regular tabletop gaming sessions, [[Trevor]] told me about a p
 
 I was right, in a way. But also very, very wrong. I had no idea at the time just how deep and interesting this rabbit hole would go.
 
+So, I opened up my handy dandy Visual Studio 2015 Community Edition, started a C++ project (an obvious language choice for a performant VM), and away I went!
+
 [[1. The instructions]]
