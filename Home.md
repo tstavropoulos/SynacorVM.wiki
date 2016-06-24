@@ -11,4 +11,4 @@ _Challenge created by Eric Wastl [@ericwastl](https://twitter.com/ericwastl)_
 
 ---
 
-[[Introduction]]
+[[0. Introduction]]
