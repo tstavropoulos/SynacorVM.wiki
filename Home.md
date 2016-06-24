@@ -7,7 +7,7 @@ _Challenge created by Eric Wastl [@ericwastl](https://twitter.com/ericwastl)_
 
 ---
 
-**Warning: The Following Wiki is a huge spoiler for the challenge. If you plan on doing the challenge yourself or have not yet completed it, be forewarned that pages of this Wiki will blatantly give thought processes and solutions to the puzzles without additional warning.**
+**The Following Wiki is a huge spoiler for the challenge. If you plan on doing the challenge yourself or have not yet completed it, be forewarned that pages of this Wiki will blatantly give thought processes and solutions to the puzzles without additional warning.**
 
 ---
 
