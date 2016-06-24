@@ -12,6 +12,6 @@ _Challenge created by Eric Wastl [@ericwastl](https://twitter.com/ericwastl)_
 ---
 
 ### Navigation:  
-[[Introduction]]
-[[Table of Contents]]
-[[About Us]]
+* [[Introduction]]
+* [[Table of Contents]]
+* [[About Us]]
